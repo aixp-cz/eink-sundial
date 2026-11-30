@@ -1,0 +1,12 @@
+ABOUT_ME.*
+KICKOFF.md
+setup.sh
+setup.ps1
+.venv/
+__pycache__/
+.playwright-mcp/
+.pytest_cache/
+sim/suntab.npz
+out/experiments/_blank.png
+out/experiments/_m.json
+out/experiments/photo_test.*
